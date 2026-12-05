@@ -1,0 +1,19 @@
+{
+  "ac": [
+    {"hex": "4bb1c5", "type": "adsb_icao", "flight": "THY4KZ  ", "r": "TC-JTJ", "t": "A321",
+     "alt_baro": 10000, "alt_geom": 10350, "gs": 300.0, "track": 87.5, "baro_rate": -1000,
+     "squawk": "4521", "category": "A3", "lat": 41.0712, "lon": 28.9934,
+     "seen_pos": 0.4, "seen": 0.2, "dst": 3.12, "dir": 45.1},
+    {"hex": "4baa01", "type": "adsb_icao", "flight": "PGT2AB  ", "r": "TC-NBA", "t": "A20N",
+     "alt_baro": "ground", "gs": 12.0, "track": 180.0, "category": "A3",
+     "lat": 40.9769, "lon": 28.8146, "seen_pos": 1.1, "seen": 1.0, "dst": 10.4, "dir": 240.0},
+    {"hex": "~2a3f01", "type": "tisb_other", "alt_baro": 1500, "gs": 90.0,
+     "lat": 41.2001, "lon": 29.1002, "seen_pos": 5.0, "seen": 4.5, "dst": 12.0, "dir": 30.0},
+    {"hex": "4b8e11", "type": "mode_s", "flight": "SXS9JA  ", "alt_baro": 37000, "seen": 2.0}
+  ],
+  "msg": "No error",
+  "now": 1764936000000,
+  "total": 4,
+  "ctime": 1764936000123,
+  "ptime": 1
+}

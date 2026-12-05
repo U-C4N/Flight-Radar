@@ -1,0 +1,247 @@
+/* Flight-Radar TUI, "Night Scope" palette (spec section 13.1, dark theme).
+   bg #0B1220  panel #111A2E  panel-2 #16213A  border #1E2A44  text #E6EDF7
+   muted #8A97B0  phosphor #3DDC97  phosphor-dim #1F6F52  amber #FFB547
+   red #FF5D5D  cyan #4CC9F0 */
+
+Screen {
+    background: #0B1220;
+    color: #E6EDF7;
+    layers: base overlay;
+}
+
+/* -- header ---------------------------------------------------------------- */
+
+#header {
+    dock: top;
+    height: 1;
+    background: #111A2E;
+}
+
+#brand, #keys, #status, #credit, #byline, #clock {
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+}
+
+#brand {
+    width: 1fr;
+    height: 1;
+}
+
+#clock {
+    width: auto;
+    height: 1;
+}
+
+/* -- body ------------------------------------------------------------------ */
+
+#body {
+    height: 1fr;
+}
+
+RadarView {
+    width: 1fr;
+    height: 1fr;
+    background: #0B1220;
+    border: round #1E2A44;
+    border-title-color: #3DDC97;
+    border-title-style: bold;
+    padding: 0;
+}
+
+RadarView.alert {
+    border: heavy #FF5D5D;
+    border-title-color: #FF5D5D;
+}
+
+#side {
+    width: 58;
+    height: 1fr;
+}
+
+#table {
+    height: 1fr;
+    background: #111A2E;
+    border: round #1E2A44;
+    border-title-color: #3DDC97;
+    border-title-style: bold;
+    scrollbar-size-vertical: 1;
+    scrollbar-color: #1F6F52;
+    scrollbar-background: #111A2E;
+}
+
+#table:focus {
+    border: round #1F6F52;
+}
+
+#table > .datatable--header {
+    background: #16213A;
+    color: #8A97B0;
+    text-style: bold;
+}
+
+#table > .datatable--cursor {
+    background: #173049;
+    color: #4CC9F0;
+    text-style: bold;
+}
+
+#table > .datatable--hover {
+    background: #16213A;
+}
+
+#table > .datatable--header-hover {
+    background: #16213A;
+}
+
+#table > .datatable--even-row,
+#table > .datatable--odd-row {
+    background: #111A2E;
+}
+
+#selected {
+    height: 6;
+    background: #111A2E;
+    border: round #1E2A44;
+    border-title-color: #4CC9F0;
+    border-title-style: bold;
+    padding: 0 1;
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+}
+
+#events {
+    height: 10;
+    background: #111A2E;
+    border: round #1E2A44;
+    border-title-color: #FFB547;
+    border-title-style: bold;
+    padding: 0 1;
+    scrollbar-size-vertical: 1;
+    scrollbar-color: #1F6F52;
+    scrollbar-background: #111A2E;
+}
+
+/* -- footer ---------------------------------------------------------------- */
+
+#footer {
+    dock: bottom;
+    height: 2;
+    background: #111A2E;
+}
+
+#keys {
+    height: 1;
+    width: 1fr;
+}
+
+#statusbar {
+    height: 1;
+}
+
+#status {
+    width: 1fr;
+    height: 1;
+}
+
+#credit {
+    width: auto;
+    height: 1;
+}
+
+#byline {
+    width: auto;
+    height: 1;
+}
+
+/* -- help overlay ---------------------------------------------------------- */
+
+HelpScreen {
+    align: center middle;
+    background: #0B1220 70%;
+}
+
+#help {
+    width: 66;
+    height: auto;
+    background: #111A2E;
+    border: round #3DDC97;
+    border-title-color: #3DDC97;
+    border-title-style: bold;
+    border-subtitle-color: #8A97B0;
+    padding: 1 2;
+}
+
+/* -- language picker ------------------------------------------------------- */
+
+LanguageScreen {
+    align: center middle;
+    background: #0B1220 70%;
+}
+
+#lang-panel {
+    width: 86;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+    background: #111A2E;
+    border: round #3DDC97;
+    border-title-color: #3DDC97;
+    border-title-style: bold;
+    border-subtitle-color: #8A97B0;
+    padding: 0 1;
+}
+
+#lang-grid {
+    grid-size: 5;
+    grid-columns: 1fr;
+    grid-rows: 7;
+    grid-gutter: 0;
+    height: auto;
+    max-height: 100%;
+    overflow-y: auto;
+    scrollbar-size-vertical: 1;
+    scrollbar-color: #1F6F52;
+    scrollbar-background: #111A2E;
+}
+
+LanguageCard {
+    width: 1fr;
+    height: 7;
+    background: #111A2E;
+    border: round #1E2A44;
+    content-align: center middle;
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+}
+
+LanguageCard.-current {
+    border: round #3DDC97;
+}
+
+LanguageCard:hover {
+    background: #16213A;
+}
+
+LanguageCard:focus {
+    background: #173049;
+    border: round #4CC9F0;
+}
+
+LanguageCard.-current:focus {
+    border: double #3DDC97;
+}
+
+/* -- toasts ---------------------------------------------------------------- */
+
+Toast {
+    background: #16213A;
+    color: #E6EDF7;
+}
+
+Toast.-warning {
+    border-left: wide #FF5D5D;
+}
+
+Toast.-information {
+    border-left: wide #3DDC97;
+}
